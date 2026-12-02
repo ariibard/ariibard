@@ -11,7 +11,7 @@ I work as a <code>Data Scientist</code> at the Ministry of Health for the Govern
 
 I’m also a university <code>lecturer</code> in Social Demography & text mining
 
-<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Rocket.gif" width="30px">&nbsp;***Projects I Collaborate On*** 
+<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Rocket.gif?raw=true" width="30px">&nbsp;***Projects I Collaborate On*** 
 
 
 <code>[Dicen los medios](https://www.dicenlosmedios.com.ar)</code> 📰 
@@ -24,31 +24,36 @@ I’m also a university <code>lecturer</code> in Social Demography & text mining
 <code>[R en Buenos Aires](https://renbaires.github.io/)</code><img height="27" src="https://avatars.githubusercontent.com/u/43609757" alt="R en Bs As logo">
 
 
-📫 Reach out to me at: <a href="arianabardauil@gmail.com"><code>arianabardauil@gmail.com</code></a>
+📫 Reach out to me at: <a href="mailto:arianabardauil@gmail.com"><code>arianabardauil@gmail.com</code></a>
 
-## 📚 My Repositorys & Learning Materials
+## 📚 My Repositories & Learning Materials
 
 <pre>
 ├─📚 <b>Courses & Education Material</b>  
 │ ├─ <a href="https://github.com/ariibard/uflo-text-mining">Text Mining for Social Research</a> — Introductory course on text processing with R, aimed at the social sciences.
 │ └─ <a href="https://github.com/ariibard/renbuenosaires_shiny_book_club_5">Shiny: User Feedback</a> — Talk presented at the Mastering Shiny Book Club.
-├─🎙️ <b>Talks & Workshops</b>  
+├─🛠️ <b>Workshops</b>  
+│ └─ <a href="https://github.com/ariibard/taller_arma_tu_cv_con_positron">Armá tu CV en Positron</a> — Hands-on workshop to build a reproducible CV with Positron, Quarto & Typst. (<a href="https://ariibard.github.io/taller_arma_tu_cv_con_positron/">website</a>)
+├─🎙️ <b>Talks & Meetups</b>  
 │ ├─ <a href="https://github.com/ariibard/mastering-shiny-welcome">Mastering Shiny Book Club welcome</a> — Slides for Mastering Shiny Book Club.
 │ ├─ <a href="https://github.com/ariibard/2024-12-02-welcome">Talk dicen los medios</a> — Materials for the talk 'How to work with millions of news'.
 │ ├─ <a href="https://github.com/ariibard/2024-12-20-welcome">R en Red</a> — Materials for the meetup R en Red: ARcenso, Oportunidades y Comunidad. 
-| └─ <a href="https://welcome20250821.netlify.app/#/title-slide">Meetup 'functions in R'</a> — Slides from the R en Buenos Aires meetup on Functions in R
-| └─ <a href="https://ariibard.github.io/2025-06-24-welcome/#/mi3rd4-git">Meetup 'Git'</a> — Slides from the R en Buenos Aires meetup on Git
+│ ├─ <a href="https://github.com/ariibard/2025-06-24-welcome">Meetup 'Git'</a> — ¡Mi3rd4, Git! Seven common Git problems and how to fix them. (<a href="https://ariibard.github.io/2025-06-24-welcome/#/mi3rd4-git">slides</a>)
+│ ├─ <a href="https://welcome20250821.netlify.app/#/title-slide">Meetup 'functions in R'</a> — Slides from the R en Buenos Aires meetup on Functions in R.
+│ ├─ <a href="https://github.com/ariibard/R-enBA-webscrapping">Meetup 'Web scraping'</a> — R en acción: web scraping with {rvest} using Argentina's Boletín Oficial.
+│ └─ <a href="https://github.com/ariibard/welcome-2026-12-01">Meetup 'R, IA y comunidad'</a> — Year-end meetup on generative AI, vibe coding & community.
 ├─🏛️ <b>Conferences</b>  
+│ ├─ <a href="https://github.com/ariibard/presentacion_latinr_recupero_de_gastos">LatinR 2024</a> — Presentation for our work on automating documentation for cost recovery.
 │ ├─ <a href="https://github.com/ariibard/r_medicine_sumar_2025">R Medicine 2025</a> — Optimizing Public Healthcare Cost Recovery with R: A Use Case from Argentina.
-│ └─ <a href="https://github.com/ariibard/presentacion_latinr_recupero_de_gastos">LatinR 2024</a> — Presentation for our work on automating documentation for cost recovery.
+│ └─ <a href="https://github.com/ariibard/gasp25-sumar">GASP 2025</a> — Using health data and text mining to improve cost recovery in the SUMAR Program.
 ├─🎨 <b>Templates</b>  
-│ └─ <a href="https://github.com/ariibard/quarto-revealjs-wildflowers">quarto-revealjs-wildflowers</a> — RevealJS template with floral style.
-| └─ <a href="https://github.com/ariibard/arcenso-useR2025">Theme of {arcenso} slides</a> — RevealJS template with argentinian style. 
-| └─ <a href="https://github.com/ariibard/quarto-typst-certificate-mastering-shiny-bookclub">Certificate theme in Typst and Quarto for the Shiny Book Club</a> (R en Buenos Aires & R-Ladies)
+│ ├─ <a href="https://github.com/ariibard/quarto-revealjs-wildflowers">quarto-revealjs-wildflowers</a> — RevealJS template with floral style.
+│ ├─ <a href="https://github.com/ariibard/arcenso-useR2025">Theme of {arcenso} slides</a> — RevealJS template with argentinian style. 
+│ └─ <a href="https://github.com/ariibard/quarto-typst-certificate-mastering-shiny-bookclub">Certificate theme in Typst and Quarto for the Shiny Book Club</a> (R en Buenos Aires & R-Ladies)
 ├─🌐 <b>Website</b>  
 │ └─ <a href="https://github.com/ariibard/web_nis">Núcleo de Innovación Social</a> — Website of Núcleo de Innovación Social.
-├─📂 <b>Datasets</b>  
-│ └─ <a href="https://github.com/ariibard/debates-argentina-2023">Argentinian Presidential Debates 2023</a> — Corpus and metadata from the 2023 presidential debates, open for text analysis.
+└─📂 <b>Datasets</b>  
+  └─ <a href="https://github.com/ariibard/debates-argentina-2023">Argentinian Presidential Debates 2023</a> — Corpus and metadata from the 2023 presidential debates, open for text analysis.
 </pre>
 
 
@@ -61,14 +66,14 @@ I’m also a university <code>lecturer</code> in Social Demography & text mining
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
   <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white">
   <img src="https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white">
-  
-
- 
-
-
 </span>
 
-
+<h4> Tools </h4>
+<span> 
+  <img src="https://img.shields.io/badge/quarto-%2375AADB.svg?style=for-the-badge&logo=quarto&logoColor=white">
+  <img src="https://img.shields.io/badge/typst-%23239DAD.svg?style=for-the-badge&logo=typst&logoColor=white">
+  <img src="https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white">
+</span>
 <h4> Other Tools and Technologies </h4>
 <span>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
